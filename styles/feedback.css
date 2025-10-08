@@ -1,0 +1,68 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 2rem;
+  padding: 0;
+  background-image: url('../image/200.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  line-height: 1.6;
+  color: #062338;
+}
+
+h2 {
+  text-align: center;
+  color: #062338;
+  margin-bottom: 1.5rem;
+}
+
+nav {
+  padding: 1.2rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: linear-gradient(90deg, #000000, #93c2ee, #000000)
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.2rem;
+  margin-bottom: 1rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+button:hover {
+  background-color: #062338;
+  color: white;
+}

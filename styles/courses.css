@@ -1,0 +1,58 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 2rem;
+  padding: 0;
+  background-image: url('../image/100.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  line-height: 1.6;
+  color: #062338;
+}
+
+h1 {
+  text-align: center;
+  color: #062338;
+  margin-bottom: 1rem;
+}
+
+nav {
+  padding: 1.2rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: linear-gradient(90deg, #000000, #93c2ee, #000000)
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin: 0.1rem 0;
+}
+
+input[type="submit"] {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #062338;
+  color: white;
+}

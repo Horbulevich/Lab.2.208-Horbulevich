@@ -1,0 +1,98 @@
+:root {
+  --main-bg: rgb(96, 136, 211);
+  --text-color: #062338;
+  --nav-bg: #333;
+  --nav-link: white;
+  --nav-link-hover: #ffcc00;
+  --p-color: #000;
+  --p-bg: #e8e8e8;
+  --font-body: 'Times New Roman', Times, serif;
+  --font-header: 'Times New Roman', Times, serif;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  margin: 2rem;
+  padding: 0;
+  background-image: url('../image/100.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  line-height: 1.6;
+  color: #062338;
+}
+
+h1 {
+  text-align: center;
+  color: var(--text-color);
+  font-family: var(--font-header);
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+nav {
+  padding: 1.2rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: linear-gradient(90deg, #000000, #93c2ee, #000000)
+}
+
+nav a {
+  color: var(--nav-link);
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--nav-link-hover);
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: var(--p-color);
+  background-color: var(--p-bg);
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+}
+
+p::first-letter {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-color);
+}
+
+p::first-line {
+  font-weight: bold;
+}
+
+img {
+  display: block;
+  margin: 1rem auto;
+  width: 50%;
+  max-width: 50%;
+  border-radius: 0.3rem;
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+ul {
+  margin-left: 2rem;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
